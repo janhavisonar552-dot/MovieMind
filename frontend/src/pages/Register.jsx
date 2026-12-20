@@ -28,7 +28,7 @@ function Register() {
 
         try {
             const response = await axios.post(
-                'http://localhost:5000/api/auth/register',
+                'https://moviemind-c6vm.onrender.com/api/auth/register',
                 formData
             );
 

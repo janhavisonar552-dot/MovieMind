@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL: 'http://localhost:5000/api'
+    baseURL: 'https://moviemind-c6vm.onrender.com/api'
 });
 
 // Fetch complete movie details
